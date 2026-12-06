@@ -19,6 +19,15 @@ header{
     background-image: linear-gradient(to right, green, rgb(200, 255, 150), green);
 }
 
+footer{
+    display: flex;
+    justify-content: space-between;
+    background-color: black;
+    color: aliceblue;
+    padding: 15px;
+    font-size: 20px;
+}
+
 section{
     width: 100%;
 }
@@ -72,7 +81,7 @@ hr{
     display: flex;
     flex-direction: column;
     align-items: center;
-    background-image: linear-gradient(to bottom, #bbb, rgb(0, 255, 4), rgb(0, 255, 4), rgb(0, 118, 18));
+    background-image: linear-gradient(to bottom, #bbb, rgb(125, 255, 145), rgb(28, 173, 49), rgb(0, 173, 26), rgb(0, 158, 24), black);
     min-width: 900px;
     min-height: 3000px;
     max-height: 5000;
