@@ -38,7 +38,7 @@ hr{
 /* sessões */
 
 #locais{
-    background-image: radial-gradient(rgb(0, 255, 0), rgb(0, 118, 18));
+    background-image: linear-gradient(to bottom, rgb(0, 183, 0), rgb(0, 118, 18), #bbb);
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -60,14 +60,19 @@ hr{
     display: flex;
     flex-direction: column;
     min-width: 900px;
-    background-image: radial-gradient(rgb(0, 255, 4), rgb(0, 118, 18));
+    background-color: #bbb;
+}
+
+.Setores{
+    background-color: #bbb;
+    border-top: 5px solid black;
 }
 
 #servidores{
     display: flex;
     flex-direction: column;
     align-items: center;
-    background-image: radial-gradient(rgb(0, 255, 4), rgb(0, 118, 18));
+    background-image: linear-gradient(to bottom, #bbb, rgb(0, 255, 4), rgb(0, 255, 4), rgb(0, 118, 18));
     min-width: 900px;
     min-height: 3000px;
     max-height: 5000;
