@@ -11,6 +11,10 @@
     <header>
       <h1>BuscaSet - Setores do IF Baiano Campus Senhor do Bonfim</h1>
       <p>Encontre os Locais e Funções dos Setores Aqui!</p>
+      <nav aria-label="Tópicos">
+        <a href="#setores">Setores</a>
+        <a href="#servidores">Servidores</a>
+      </nav>
     </header>
     <main>
       <section id="locais">
@@ -19,7 +23,10 @@
             <gmp-map center="-10.445238, -40.147357" zoom="20" map-id="mapaIF" style="height: 400px">
                 <gmp-advanced-marker position="-10.445728, -40.147050, 5" title="NEABI" id="neabi">NEABI</gmp-advanced-marker>
                 <gmp-advanced-marker position="-10.445800, -40.1468750" title="NEABI" id="pavilhan">Pavilhão Novo</gmp-advanced-marker>
-                <gmp-advanced-marker position="-10.446250, -40.146550" title="NEABI">Pavilhão dos Professores</gmp-advanced-marker>
+                <gmp-advanced-marker position="-10.445685, -40.147663" title="CAE" id="cae">CAE</gmp-advanced-marker>
+                <gmp-advanced-marker position="-10.445685, -40.147753" title="AEE" id="aee">AEE</gmp-advanced-marker>
+                <gmp-advanced-marker position="-10.446250, -40.1468750" title="NEABI" id="pavilhap">Pavilhão dos Professores</gmp-advanced-marker>
+                <gmp-advanced-marker position="-10.446350, -40.1468750" title="SRA" id="sra">SRA</gmp-advanced-marker>
             </gmp-map>
         </section>
         <sectio id="listanomes">
@@ -96,7 +103,7 @@
       </section>
       <section id="servidores">
           <hr>
-          <h2>Principais Servidores e Suas Funções</h2>
+          <h2 style="width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; background-color: white; margin: 0;">Principais Servidores e Suas Funções</h2>
           <section class="Servidores">
             <hr>
             <h2>SRA - Secretaria de Registro Acadêmico</h2>
@@ -200,7 +207,7 @@
                 </div>
             </section>
         </section>
-        <section class="Servidores">
+        <section class="Servidores" id="coodernacao">
             <hr>
             <h2>Coodernação Geral, Coodernação de Cursos e NEABI </h2>
             <h3>Diogo José</h3>
@@ -238,7 +245,7 @@
             administrativa e acompanhamento das necessidades dos alunos.
             </p>
             <h3>Alaécio Ribeiro</h3>
-            <p class="TextoInformativo">
+            <p class="TextoInformativo" id="ultimotexto">
             Alaécio santos Ribeiro atua como coordenador do curso de Licenciatura em Ciência da
             Computação e também exerce a função de coordenador do grupo gestor local do NEABI,
             relacionado aos estudos afro-brasileiros e indígenas.
@@ -257,7 +264,7 @@
             respeitoso e inclusivo.
             </p>
             <section class="Imagens_servidores">
-                <h2>Imagens dos Servidores</h2>
+                <h2 id="ultimoh2">Imagens dos Servidores</h2>
                 <div class="Container_de_Imagens">
                     <figure>
                         <img src="/img/IMG-20261130-WA0064.jpg">
@@ -289,5 +296,5 @@
             <p>Desenvolvido por: Pedro, Esther, Amanda e Maria Isabel.</p>
         </div>
     </footer>
-  </body>
+</body>
 </html>
